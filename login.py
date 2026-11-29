@@ -19,6 +19,8 @@ def register(user_id, password):
             if not str(user_id).isdigit():
                 print("Error: User ID must be a numerical value.")
                 continue
+            elif str(user_id).isdigit():
+                break
             user_id_str = str(user_id)
             if user_id_str in users:
                 print("Error: User ID already exists. Please choose another user ID.")
